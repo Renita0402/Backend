@@ -8,8 +8,7 @@ const OurProducts = () => {
   return (
     <>
       <div>
-
-        {/* Images Section */}
+       
         <div className="pt-24">
 
           <div className="flex flex-wrap mb-5 justify-center items-center gap-20">
@@ -30,7 +29,7 @@ const OurProducts = () => {
 
         </div>
 
-        {/* Our Products Section */}
+       
         <div className="pt-5 px-10">
 
           <h1 className="text-2xl font-bold text-center mb-4">
@@ -44,7 +43,7 @@ const OurProducts = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
 
-            {/* Signature Cones */}
+          
             <div className="text-center p-5 shadow-md rounded-xl">
               <h2 className="text-lg font-bold mb-3">
                 Signature Cones
@@ -61,7 +60,7 @@ const OurProducts = () => {
               </button>
             </div>
 
-            {/* Ice Cream Bars */}
+          
             <div className="text-center p-5 shadow-md rounded-xl">
               <h2 className="text-lg font-bold mb-3">
                 Signature Ice Cream Bars
@@ -78,7 +77,6 @@ const OurProducts = () => {
               </button>
             </div>
 
-            {/* Chocolates */}
             <div className="text-center p-5 shadow-md rounded-xl">
               <h2 className="text-lg font-bold mb-3">
                 Delicious Chocolates
