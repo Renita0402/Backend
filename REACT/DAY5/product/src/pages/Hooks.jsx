@@ -22,4 +22,4 @@ const Hooks = () => {
   );
 }
 
-export default Hooks;
+export default Hooks; 

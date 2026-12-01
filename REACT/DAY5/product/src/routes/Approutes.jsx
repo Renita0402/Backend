@@ -11,8 +11,9 @@ const Approutes = () => {
 
      
        <Route path="/ProductList" element = {<ProductList/>} />
+       <Route  path="/"  element={<Product/>} />
        <Route path="/Hooks" element = {<Hooks/>} />
-       <Route path="/ProductList/:Productid"element={<Product/>}/>
+       <Route path="/productlist/:productid"element={<Product/>}/>
 
 
       </Routes>

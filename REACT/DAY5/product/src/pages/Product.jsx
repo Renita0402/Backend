@@ -18,17 +18,21 @@ const items = [
 
 
   const move = useNavigate()
-
-  const { Productid } = useParams()
-
-
-let productsinlge = items.find((e,i)=>i ==Number(Productid))
- 
-  const back = ()=>{
-
+  const back =()=>{
     move(-1)
-
   }
+
+  const { productid } = useParams()
+
+
+let productsinlge = items.find((e,i)=>i==productid)
+console.log(productsinlge)
+ 
+  // const back = ()=>{
+
+  //   move(-1)
+
+  // }
 
 return (
    <>
@@ -36,11 +40,14 @@ return (
 <div className="bg-blue-950 h-142 flex justify-center items-center">
 
 <div className="bg-gray-300 flex flex-col  items-center h-50 w-50  p-4 ">
-    Product Single  {Productid}
-
+   {productsinlge ? (
+  <>
     <h2>{productsinlge.productname}</h2>
     <p>{productsinlge.price}</p>
-
+  </>
+) : (
+  <p>Product Not Found</p>
+)}
   <button onClick={back} className="bg-black  text-white  w-30 p-1 rounded-2xl ">Back</button>
 
 

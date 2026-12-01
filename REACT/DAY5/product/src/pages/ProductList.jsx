@@ -28,7 +28,7 @@ const handlebtn = (productid)=>{
   return (
     
     <>
-   <div className="bg-gray-200 flex justify-center items-center  p-18 gap-10 h-150">
+   <div className="bg-gray-200 flex justify-center items-center flex-wrap p-18 gap-7 h-150">
       {items.map((e,i)=>(
         <div key={i} className="bg-white flex  flex-col rounded-4xl w-50 p-7 text-center">
             <h2>{e.productname}</h2>
